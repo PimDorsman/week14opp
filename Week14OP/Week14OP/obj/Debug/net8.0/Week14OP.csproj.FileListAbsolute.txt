@@ -1,0 +1,14 @@
+S:\TTK\Programming for beginners\Week14\Week14OP\Week14OP\bin\Debug\net8.0\Week14OP.exe
+S:\TTK\Programming for beginners\Week14\Week14OP\Week14OP\bin\Debug\net8.0\Week14OP.deps.json
+S:\TTK\Programming for beginners\Week14\Week14OP\Week14OP\bin\Debug\net8.0\Week14OP.runtimeconfig.json
+S:\TTK\Programming for beginners\Week14\Week14OP\Week14OP\bin\Debug\net8.0\Week14OP.dll
+S:\TTK\Programming for beginners\Week14\Week14OP\Week14OP\bin\Debug\net8.0\Week14OP.pdb
+S:\TTK\Programming for beginners\Week14\Week14OP\Week14OP\obj\Debug\net8.0\Week14OP.GeneratedMSBuildEditorConfig.editorconfig
+S:\TTK\Programming for beginners\Week14\Week14OP\Week14OP\obj\Debug\net8.0\Week14OP.AssemblyInfoInputs.cache
+S:\TTK\Programming for beginners\Week14\Week14OP\Week14OP\obj\Debug\net8.0\Week14OP.AssemblyInfo.cs
+S:\TTK\Programming for beginners\Week14\Week14OP\Week14OP\obj\Debug\net8.0\Week14OP.csproj.CoreCompileInputs.cache
+S:\TTK\Programming for beginners\Week14\Week14OP\Week14OP\obj\Debug\net8.0\Week14OP.dll
+S:\TTK\Programming for beginners\Week14\Week14OP\Week14OP\obj\Debug\net8.0\refint\Week14OP.dll
+S:\TTK\Programming for beginners\Week14\Week14OP\Week14OP\obj\Debug\net8.0\Week14OP.pdb
+S:\TTK\Programming for beginners\Week14\Week14OP\Week14OP\obj\Debug\net8.0\Week14OP.genruntimeconfig.cache
+S:\TTK\Programming for beginners\Week14\Week14OP\Week14OP\obj\Debug\net8.0\ref\Week14OP.dll
